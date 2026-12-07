@@ -7,6 +7,7 @@
 
 ## 🚀 Projects
 
+- **CampusHire AI** — AI-powered campus placement preparation: mock interviews, readiness assessment and personalised roadmaps (PHP + MySQL, Gemini AI). — [Try it live](https://campushire-ai.infinityfreeapp.com/)
 - **AI-Based People Counting Analytics System** — Real-time people detection, tracking and counting using YOLOv8 and a PyQt5 dash. — [Try it live](https://ai-based-people-counting-analytics-system-production.up.railway.app)
 - **IMDB Sentiment Analysis** — Movie review sentiment classification with DistilBERT and FastAPI. — [Try it live](https://huggingface.co/spaces/Varund88/imdb-sentiment-analysis)
 - **Feed The Future** — Food donation platform connecting restaurants with surplus food to people in need. — [Visit live](https://feed-the-future.whf.bz/)
